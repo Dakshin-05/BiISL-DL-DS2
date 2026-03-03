@@ -1,0 +1,338 @@
+uid,gloss,video_path
+4de172f1-39c7-42f3-b7ec-fef38c8926d9,Beautiful,Dataset/Beautiful/MVI_9726.MOV
+ddc00b49-50c0-4692-8d58-f7f2cf9aea41,Beautiful,Dataset/Beautiful/MVI_9725.MOV
+f014bf70-de31-44ea-b7b0-fc52f2e9d4f7,Beautiful,Dataset/Beautiful/MVI_9571.MOV
+4550b8c5-72e4-4178-84be-56b4fdfaa397,Beautiful,Dataset/Beautiful/MVI_9572.MOV
+f1e3c97a-8065-43bf-9dd0-5a2fcc98596b,Beautiful,Dataset/Beautiful/MVI_9724.MOV
+d530c559-db7a-47a9-b8ef-79b092d68115,Beautiful,Dataset/Beautiful/MVI_9569.MOV
+9ceb665d-a926-4ae1-a9cd-f491a2b7214e,Beautiful,Dataset/Beautiful/MVI_9570.MOV
+db13a19c-3d2c-4fd6-87c1-809b32093692,Beautiful,Dataset/Beautiful/MVI_9723.MOV
+ed3c428e-32ab-422d-8cf6-9ced40c63cbc,Blind,Dataset/Blind/MVI_9584.MOV
+95a7a199-1a35-461c-a386-e4e0be6447f8,Blind,Dataset/Blind/MVI_9587.MOV
+551a5a78-6547-4ea8-b052-273e79d62e78,Blind,Dataset/Blind/MVI_9855.MOV
+29bd8e37-0769-4c73-8d92-c20123bcac5d,Blind,Dataset/Blind/MVI_9852.MOV
+fbcc0a66-b428-4180-ab9f-fc99aba49633,Blind,Dataset/Blind/MVI_9586.MOV
+dffd7b9c-e443-4264-a429-9a6b5b12b3f4,Blind,Dataset/Blind/MVI_9585.MOV
+3458c4f3-e2f4-44a1-8200-85af9f9c52df,Blind,Dataset/Blind/MVI_9853.MOV
+88ebe5b7-385d-425e-988e-f15217ef942e,Blind,Dataset/Blind/MVI_9854.MOV
+2cdcb6b9-7247-432d-ae15-008ffa3e9d0c,Daughter,Dataset/Daughter/MVI_3758.MOV
+17db0b09-f679-4590-91c4-73234cfe01db,Daughter,Dataset/Daughter/MVI_5223.MOV
+3263c93a-0d22-4e3b-837b-e5d6a243c589,Daughter,Dataset/Daughter/MVI_5222.MOV
+dd0bc5d3-35c2-43b3-bebb-ddb3e9bcc348,Daughter,Dataset/Daughter/MVI_3904.MOV
+ac303f0a-a339-4511-b18a-cc4e7c2e72ff,Daughter,Dataset/Daughter/MVI_4054.MOV
+a20197d2-8eb3-4901-aaf6-417866ec6428,Daughter,Dataset/Daughter/MVI_3757.MOV
+ff2d80b2-8e58-46e4-a6b5-7c68abf02275,Daughter,Dataset/Daughter/MVI_4934.MOV
+83920647-e94b-4f49-886e-d399af11231e,Daughter,Dataset/Daughter/MVI_4935.MOV
+9a23e73b-c840-41f6-a018-450d2d289a13,Daughter,Dataset/Daughter/MVI_3756.MOV
+9792e896-f038-4a6c-956f-34ab42d5fab5,Daughter,Dataset/Daughter/MVI_4221.MOV
+99bc5d7e-a4b7-4966-aa16-cbc0491c8862,Daughter,Dataset/Daughter/MVI_3905.MOV
+fd9ebb80-6e90-4f77-9f8e-3a56442f0278,Daughter,Dataset/Daughter/MVI_5074.MOV
+3ca0b19b-03e5-4a5e-a403-478e28a72963,Daughter,Dataset/Daughter/MVI_4056.MOV
+440b08cb-a0d1-47e8-9c8f-f41542a44fd6,Daughter,Dataset/Daughter/MVI_5075.MOV
+f272a6a4-fa97-4e69-b8dd-c92d04a062bf,Daughter,Dataset/Daughter/MVI_5221.MOV
+13d841d4-a90f-4bc5-9ced-c5eff452ca35,Daughter,Dataset/Daughter/MVI_3903.MOV
+19284433-35c3-49e9-84a5-77cb1cf95d73,Daughter,Dataset/Daughter/MVI_4936.MOV
+584a20b7-9791-4907-a242-d075acea3517,Daughter,Dataset/Daughter/MVI_5076.MOV
+c4fc00ea-b8a9-45d1-b949-1db3951ba6d9,Daughter,Dataset/Daughter/MVI_4055.MOV
+32c6746c-2f27-44e6-8d6f-4c6cf575b99c,Deaf,Dataset/Deaf/MVI_9580.MOV
+229ece5d-e6e9-4aa1-9962-e5e378b4200d,Deaf,Dataset/Deaf/MVI_9583.MOV
+d597a4ea-8baf-4798-b002-f4562bfce2f0,Deaf,Dataset/Deaf/MVI_9581.MOV
+0f1cd25e-339d-4252-a39a-9369a294f354,Deaf,Dataset/Deaf/MVI_9848.MOV
+690103ae-d83d-466f-a3b9-cd731006511d,Deaf,Dataset/Deaf/MVI_9851.MOV
+1ef42b5a-2eb5-4314-bfd2-8e775695aed9,Deaf,Dataset/Deaf/MVI_9849.MOV
+cbe4ddf0-ac06-42ae-ad4c-4b686a6b841a,Deaf,Dataset/Deaf/MVI_9850.MOV
+cdcc86e3-5bbb-4b06-bdd1-9e6671c1dd1b,Deaf,Dataset/Deaf/MVI_9582.MOV
+f168743f-5fef-4c85-8b93-85aeec274542,Fall,Dataset/Fall/MVI_5436.MOV
+ad926492-507e-4da0-bf53-e241fb71860c,Fall,Dataset/Fall/MVI_4999.MOV
+e1b2d820-6490-452b-8463-572bd3b23404,Fall,Dataset/Fall/MVI_5001.MOV
+16fd800c-ebd0-4721-b1be-5df20ff8fe2b,Fall,Dataset/Fall/MVI_4578.MOV
+2dcc3e2d-e9da-4fbc-bd24-e5bea2c07c67,Fall,Dataset/Fall/MVI_5433.MOV
+b6136cc7-ac70-45ce-8e8c-f414323ea2e9,Fall,Dataset/Fall/MVI_4577.MOV
+62c5c6d9-8c40-4b4f-a9ae-238dc8ca3b32,Fall,Dataset/Fall/MVI_4579.MOV
+dc9229fa-3f2e-4af6-b44f-3a02270492ef,Fall,Dataset/Fall/MVI_5435.MOV
+0b23038b-a01a-4d56-ad80-e1cc61f41819,Fall,Dataset/Fall/MVI_5434.MOV
+258907c7-2f5f-47ed-ac5c-79825da896dd,Fall,Dataset/Fall/MVI_5000.MOV
+7301e463-fb82-4307-9100-51182c790f57,Fall,Dataset/Fall/MVI_4580.MOV
+841466fb-68c7-47e9-89d0-ebc8a2d17da0,Father,Dataset/Father/MVI_3765.MOV
+c9094c38-cd11-4aef-bb4d-3a5449501561,Father,Dataset/Father/MVI_3763.MOV
+d800de4f-6dba-4e16-ba39-81a3483ae007,Father,Dataset/Father/MVI_3909.MOV
+a63be91d-4010-437f-a9fe-689aa4ccf443,Father,Dataset/Father/MVI_3912.MOV
+9a0720be-c324-4e28-beee-2be294b83ee6,Father,Dataset/Father/MVI_4061.MOV
+9703cb27-6b2a-449c-93f1-cf928a6d30b3,Father,Dataset/Father/MVI_5080.MOV
+7de41581-686a-4901-80cb-a45a54e056e0,Father,Dataset/Father/MVI_4060.MOV
+e1fdb5a2-e2b1-4572-9645-2795ca46b811,Father,Dataset/Father/MVI_3764.MOV
+43b2ddd9-f36f-47d8-aa75-92e14ad20663,Father,Dataset/Father/MVI_4941.MOV
+5ae3e006-6341-4318-b019-9da660710f22,Father,Dataset/Father/MVI_4942.MOV
+607634c2-5195-4524-b7bf-9a40a1e8d580,Father,Dataset/Father/MVI_4062.MOV
+be0af6be-84a0-4e79-92cf-273d931798d1,Father,Dataset/Father/MVI_5229.MOV
+6d914aaa-32d7-4d8b-9817-d87f5fe0637e,Father,Dataset/Father/MVI_5228.MOV
+eca90a04-35c4-4cd7-b9b2-5ed1b1c67ba7,Father,Dataset/Father/MVI_5227.MOV
+0b8c126c-f9d1-4238-a319-ec14f49eef1c,Father,Dataset/Father/MVI_4940.MOV
+ce2c5ebd-72f6-402f-881e-8994f5aee43e,Father,Dataset/Father/MVI_3910.MOV
+e3f41db9-5464-4167-90d9-1306c085c991,Father,Dataset/Father/MVI_5081.MOV
+a7894819-57f3-4236-b796-98bdd9f196ec,Father,Dataset/Father/MVI_5082.MOV
+e58c6e42-605e-47f6-9fad-798e64d12f30,Father,Dataset/Father/MVI_4223.MOV
+3b3c73c6-3e4b-45e8-9627-db4ae4693e7d,Good evening,Dataset/Good evening/MVI_0055.MOV
+46ea8a32-44a8-4511-9ee0-25e3ee568d12,Good evening,Dataset/Good evening/MVI_005_4 (3).MOV
+cc6bba04-90e3-4201-8c08-51ca4c260d95,Good evening,Dataset/Good evening/MVI_9977.MOV
+00a2f25e-f916-4c3e-ac89-ef96ea3ade53,Good evening,Dataset/Good evening/MVI_9940.MOV
+384dab70-79bf-4f5a-bb15-b50106a20187,Good evening,Dataset/Good evening/MVI_9942.MOV
+daf19479-3421-4840-a390-10d1cdeaa573,Good evening,Dataset/Good evening/MVI_0106.MOV
+a12c7a96-2808-4ebb-82bf-8492c0bd3bc8,Good evening,Dataset/Good evening/MVI_9941.MOV
+27ac67eb-5d81-4f79-8df6-021a8a0e8957,Good evening,Dataset/Good evening/MVI_9978.MOV
+e115296a-94a9-4d00-9e52-f801cae9d664,Good evening,Dataset/Good evening/MVI_0105.MOV
+96d93938-0ec8-40bd-96fd-4b4ed5e08261,Good evening,Dataset/Good evening/MVI_005_4 (1).MOV
+5d074927-def7-42b5-9395-dea8bd2ac227,Good evening,Dataset/Good evening/MVI_9976.MOV
+1bad9a3b-bb30-4e0a-a820-e89b50f00394,Good evening,Dataset/Good evening/MVI_0001.MOV
+eddf2316-23aa-448b-b7f5-a9f170d1c06c,Good evening,Dataset/Good evening/MVI_0054.MOV
+9db204da-9356-47d8-b323-d1015b7768d3,Good evening,Dataset/Good evening/MVI_9943.MOV
+8af74382-634d-4499-ae5c-0b6987f9120e,Good evening,Dataset/Good evening/MVI_0052.MOV
+d363241a-03ac-43b8-8644-d81814625c61,Good evening,Dataset/Good evening/MVI_9998.MOV
+4a4d4372-3438-40c9-bb2a-ad6701a02d9a,Good evening,Dataset/Good evening/MVI_9979.MOV
+79ca5b3f-3387-4045-a920-bdff29da633a,Good evening,Dataset/Good evening/MVI_0053.MOV
+b605b3bf-e2b6-420d-93e1-4d3ad7b98115,Good evening,Dataset/Good evening/MVI_005_4 (2).MOV
+70a08afb-8402-4e6e-a862-5deeee64c25f,Good evening,Dataset/Good evening/MVI_0107.MOV
+7905cf3f-257e-40cf-a0e1-e88dd55a6bc8,Good evening,Dataset/Good evening/MVI_9999.MOV
+42860671-927b-48ec-ab68-f1d2feeb0535,Good night,Dataset/Good night/MVI_9946.MOV
+b16e8f9d-94a5-4192-9d2b-7309e7a70873,Good night,Dataset/Good night/MVI_9983.MOV
+0d8e6232-68f8-4345-b7be-7f58762a2ef0,Good night,Dataset/Good night/MVI_9944.MOV
+962c9f68-1558-4952-a13f-e753a75719e0,Good night,Dataset/Good night/MVI_005_6.MOV
+94379372-e9b6-4df6-b010-9ede94370e73,Good night,Dataset/Good night/MVI_0057.MOV
+68a2cce7-d57f-40f0-b2b6-de4060b064e1,Good night,Dataset/Good night/MVI_0003.MOV
+ead169ac-fe09-49d1-a562-8a882e760cd0,Good night,Dataset/Good night/MVI_0055.MOV
+bfc7b325-760c-4a3a-bcf3-05943e93d8bd,Good night,Dataset/Good night/MVI_0110.MOV
+c0fbf909-1b12-4459-bf3b-8a1a03ff4e4d,Good night,Dataset/Good night/MVI_0109.MOV
+5b9c762b-8330-4b44-b7b5-33e92c347ae6,Good night,Dataset/Good night/MVI_0004.MOV
+15018d48-4935-41af-b22c-abeac96cac87,Good night,Dataset/Good night/MVI_9980.MOV
+296d8312-b94f-44a9-98b4-a0350f031a99,Good night,Dataset/Good night/MVI_0059.MOV
+a95eeae8-8afc-4f0b-b8b9-9fe0009fc237,Good night,Dataset/Good night/MVI_0057_.MOV
+b0e1f50b-03bd-48ca-a18c-420abe6b10b2,Good night,Dataset/Good night/MVI_0056.MOV
+a1dd6388-553a-445b-958e-ab3871d68c28,Good night,Dataset/Good night/MVI_9981.MOV
+29494254-89ac-4f04-9f5f-050ad0eae158,Good night,Dataset/Good night/MVI_9945.MOV
+aee6ed03-043a-44e2-95e5-56166385cf5d,Good night,Dataset/Good night/MVI_9982.MOV
+e6d9900e-d594-41bc-a668-f63b495ec50d,Good night,Dataset/Good night/MVI_0002.MOV
+b0596776-b7ab-4541-b6fa-f30f72dba270,Good night,Dataset/Good night/MVI_9947.MOV
+0017bd35-9c19-4ad1-bf6b-f3738fcb8886,Good night,Dataset/Good night/MVI_0108.MOV
+4eb9a8aa-9f47-4fe9-845c-31ddaf4cf688,Good night,Dataset/Good night/MVI_0058.MOV
+764e0281-df69-4674-a4e9-921f41d22589,Mother,Dataset/Mother/MVI_3760.MOV
+3300eaba-2da8-4e76-be76-90c953a34741,Mother,Dataset/Mother/MVI_4938.MOV
+81c5f2a3-cda3-4d51-bc1b-d7f1c6154d75,Mother,Dataset/Mother/MVI_4937.MOV
+9f19d7a1-caec-41fc-a2e9-370e385b5383,Mother,Dataset/Mother/MVI_4057.MOV
+1915bca6-1b2b-4248-ac94-6c1c3bb33801,Mother,Dataset/Mother/MVI_3906.MOV
+e27cf46d-2931-49ed-8857-e4946e63c742,Mother,Dataset/Mother/MVI_4222.MOV
+4a54f928-f354-454b-b305-cfeea28d0458,Mother,Dataset/Mother/MVI_3761.MOV
+f96ebf94-f772-462e-80c1-72a0ed726b21,Mother,Dataset/Mother/MVI_3908.MOV
+7469ebd7-33e6-40be-9334-c94551f8bff4,Mother,Dataset/Mother/MVI_4059.MOV
+2a3b55d8-89c8-4e88-8931-390d1f69d3ec,Mother,Dataset/Mother/MVI_5225.MOV
+af62e182-60c4-408d-8a63-65913fb5efa4,Mother,Dataset/Mother/MVI_4939.MOV
+b898bef7-9d9e-4b41-b04f-6d605a4fa61c,Mother,Dataset/Mother/MVI_5077.MOV
+b004c0f6-6117-45b8-813b-d3c3aceb023a,Mother,Dataset/Mother/MVI_3907.MOV
+1a3c9406-f1f4-42f1-91b0-22248ebc9155,Mother,Dataset/Mother/MVI_4058.MOV
+caa0f500-ecf8-4413-b6c3-0e320bd28eab,Mother,Dataset/Mother/MVI_3762.MOV
+364df231-d19b-4ec6-a689-ea4e464f7080,Mother,Dataset/Mother/MVI_5079.MOV
+36d5efb9-dac2-4342-98ed-416c0aad8dc6,Mother,Dataset/Mother/MVI_5226.MOV
+633c7f7d-f608-4830-9485-2d48d333f821,Mother,Dataset/Mother/MVI_5224.MOV
+d70202d2-c2b2-4459-867e-df4a17b791ee,Mother,Dataset/Mother/MVI_5078.MOV
+86bf4d39-2f88-45a1-bfc1-c5ca6d6a059f,Parent,Dataset/Parent/MVI_4063.MOV
+1cb1f364-efc9-449a-901f-98ee7629f816,Parent,Dataset/Parent/MVI_4064.MOV
+7b088096-4795-4b76-8ccb-21da19e69292,Parent,Dataset/Parent/MVI_3767.MOV
+a086d564-e426-435b-b440-a259090d95a6,Parent,Dataset/Parent/MVI_3766.MOV
+134f838c-8c12-49fe-92e9-b37a43e9fd15,Parent,Dataset/Parent/MVI_5232.MOV
+45514f74-13cd-4ded-b9c1-c3b8dfb34589,Parent,Dataset/Parent/MVI_5083.MOV
+c2635de7-bd00-4950-b780-e83a7362ce42,Parent,Dataset/Parent/MVI_4945.MOV
+974cc103-365a-465b-b68b-2846a3f3b6d4,Parent,Dataset/Parent/MVI_4225.MOV
+48b1a8ed-4afb-444c-bbfd-f5cdc901e6be,Parent,Dataset/Parent/MVI_4943.MOV
+43620e5a-938f-47f0-b45a-657654c23ffa,Parent,Dataset/Parent/MVI_5231.MOV
+8afaec6b-5183-408b-86c0-eadcfb5856a3,Parent,Dataset/Parent/MVI_5085.MOV
+428b4e1e-f50e-4cb5-a83f-5da1337cf0ce,Parent,Dataset/Parent/MVI_5233.MOV
+5ae9e0f9-fa2d-4905-8c6c-148d1580f609,Parent,Dataset/Parent/MVI_5084.MOV
+1fd05db5-7354-48e3-b60a-fd63b80c83d5,Parent,Dataset/Parent/MVI_3916.MOV
+5a7e8ea4-f184-4356-b2ae-27d14a680f5f,Parent,Dataset/Parent/MVI_4944.MOV
+1fc51b93-7f39-4ec2-a83d-54d043cb8e33,Parent,Dataset/Parent/MVI_3768.MOV
+06268bc8-27f6-4ab6-a4f2-7256bf53cbbb,Parent,Dataset/Parent/MVI_4065.MOV
+ceb803ad-d5ec-427c-8dc9-ed5eef7473fa,Parent,Dataset/Parent/MVI_3914.MOV
+8d6b1762-3a3b-4f3a-b968-1c247b7f11cf,Parent,Dataset/Parent/MVI_3915.MOV
+ad06dab3-61b8-4ed9-b5e5-ea7a7e6f0086,Pleased,Dataset/Pleased/MVI_9955.MOV
+9d4a3908-9638-4cbc-8642-2c223559ac7e,Pleased,Dataset/Pleased/MVI_0116.MOV
+36589bc1-70ed-4292-a166-1bf4ece0ff91,Pleased,Dataset/Pleased/MVI_9988.MOV
+4cce0f5e-9009-4d69-a068-f3c133d3a563,Pleased,Dataset/Pleased/MVI_9953.MOV
+72018c51-6d66-423f-bee5-9039f41b9786,Pleased,Dataset/Pleased/MVI_0010.MOV
+97cca7ad-ef63-47a3-b537-15af2da4c753,Pleased,Dataset/Pleased/MVI_0009.MOV
+b6357186-070c-421c-ad5e-95f0e2e2fb90,Pleased,Dataset/Pleased/MVI_0061.MOV
+69d61ac0-0de7-41f9-9411-c71645a3e3f2,Pleased,Dataset/Pleased/MVI_0066.MOV
+6bb2151d-5c6b-49bf-acff-fa4ec3932b4a,Pleased,Dataset/Pleased/MVI_0063.MOV
+6caa24f3-0c9e-494a-9865-16d4f10a648e,Pleased,Dataset/Pleased/MVI_0062.MOV
+38b0f8d5-bc6f-404b-9051-46fb29d1a56e,Pleased,Dataset/Pleased/MVI_9952.MOV
+c086d625-0686-4646-bc20-230bd2d58459,Pleased,Dataset/Pleased/MVI_0115.MOV
+a696674d-06ba-4476-8065-9ef3dc890e76,Pleased,Dataset/Pleased/MVI_9990.MOV
+6b757eae-d5e7-45ac-a40f-6de6721bc03c,Pleased,Dataset/Pleased/MVI_9989.MOV
+1724cb22-aa41-4b26-8b4b-f6946df69189,Pleased,Dataset/Pleased/MVI_0065.MOV
+05ef6049-0236-43ac-b428-2ee500081f01,Pleased,Dataset/Pleased/MVI_0068.MOV
+dfe054d8-2c70-45fb-a664-8adbd8143811,Pleased,Dataset/Pleased/MVI_0114.MOV
+29f93898-02c5-4cd0-9c34-ee0cccfe792d,Pleased,Dataset/Pleased/MVI_9991.MOV
+35699ffd-ab91-47c4-9051-347433f88f21,Pleased,Dataset/Pleased/MVI_0011.MOV
+c7005900-b9bb-4fc5-b861-cc688b0a4df1,Pleased,Dataset/Pleased/MVI_9954.MOV
+ca026059-be90-4548-947c-f9d45b90f3e4,Pleased,Dataset/Pleased/MVI_0067.MOV
+9b9995e8-7fac-4355-a298-0fe6299d05d9,Season,Dataset/Season/MVI_5439.MOV
+406439b8-3bae-4b12-95cc-69bc87603398,Season,Dataset/Season/MVI_4585.MOV
+d67be06b-ed28-4035-b6be-c3073e05ef90,Season,Dataset/Season/MVI_5438.MOV
+53c9269f-9caf-4e58-b894-20af7e2a03bd,Season,Dataset/Season/MVI_5003.MOV
+7982439c-0851-465a-a712-c04bc20bb791,Season,Dataset/Season/MVI_4582.MOV
+d37d3a9c-262c-4522-931f-333c75729a39,Season,Dataset/Season/MVI_4584.MOV
+10498d96-dc2e-4c1d-b617-c4c8769fdd97,Season,Dataset/Season/MVI_4581.MOV
+698816c1-4e24-4128-be13-8e818f2e5bbc,Season,Dataset/Season/MVI_5437.MOV
+6c0605d0-e53b-4f4a-8b47-c66f7146155e,Season,Dataset/Season/MVI_5004.MOV
+814fb843-95af-467c-a435-26d7560ff503,Season,Dataset/Season/MVI_5002.MOV
+48b9d0bc-8119-40f7-a21f-994d007dd18d,Season,Dataset/Season/MVI_5441.MOV
+ccf2f8a1-da28-41c5-ba7d-4731541186b7,Son,Dataset/Son/MVI_4053.MOV
+57f07158-68de-4c6a-8b89-b9e5354260ee,Son,Dataset/Son/MVI_3754.MOV
+3f1f7a7b-ab8e-483c-826c-937c6c17c5d2,Son,Dataset/Son/MVI_4933.MOV
+565fd7ec-7c5f-47d7-890e-ddfb35d45447,Son,Dataset/Son/MVI_3900.MOV
+0b07525f-5263-48c4-92fa-d279adf99c6a,Son,Dataset/Son/MVI_5071.MOV
+6f0faff2-1c94-407d-aaf5-eac930ea4047,Son,Dataset/Son/MVI_5218.MOV
+3bff173d-3811-4414-b329-103e6620cb9f,Son,Dataset/Son/MVI_5073.MOV
+44f00b3a-4ade-4306-a2df-15a5f07ee079,Son,Dataset/Son/MVI_3902.MOV
+63d1219a-b59c-467b-a508-7f4bc19903ac,Son,Dataset/Son/MVI_5219.MOV
+bf0e21f6-6313-4c8d-8337-e1c5013e15db,Son,Dataset/Son/MVI_5072.MOV
+aae410ea-42e9-47fd-bcc4-bd75c0066652,Son,Dataset/Son/MVI_3901.MOV
+c6a8a1fb-7c20-4897-9527-3a7f76d026ef,Son,Dataset/Son/MVI_4052.MOV
+34e5dafb-e4db-4017-a0f5-59103328687f,Son,Dataset/Son/MVI_4932.MOV
+4cbfc89a-457a-4176-b47b-f57e8c399074,Son,Dataset/Son/MVI_4051.MOV
+afaad806-1438-4602-bfaa-58b0229a43db,Son,Dataset/Son/MVI_4931.MOV
+1bed70cf-29b0-41db-9dba-eef9b3da5d94,Son,Dataset/Son/MVI_3755.MOV
+5538c115-fc3d-4e6d-93f6-b04e1bd0b50c,Son,Dataset/Son/MVI_5220.MOV
+11b0042c-56e1-4cfa-b44f-664bc125e7b5,Son,Dataset/Son/MVI_4219.MOV
+9833bc63-bbed-4ede-9f35-1772a98f8707,Son,Dataset/Son/MVI_3753.MOV
+f2922083-40d8-4b9b-8774-c9e34ab1c6e2,Spring,Dataset/Spring/MVI_5427.MOV
+aa113954-37b2-45cf-a878-7ebe34030494,Spring,Dataset/Spring/MVI_4995.MOV
+d0f68d8d-42f9-4082-9f47-4854ff6a7124,Spring,Dataset/Spring/MVI_5426.MOV
+4fb54ce7-d7cf-4354-9b27-1739ec2d8190,Spring,Dataset/Spring/MVI_4994.MOV
+e7c4d16a-b4b5-44ae-9208-d85975f2042b,Spring,Dataset/Spring/MVI_4570.MOV
+9bcfa6f4-4d34-4659-9d04-f487c14ac19b,Spring,Dataset/Spring/MVI_5425.MOV
+e16b8b3e-6556-4535-a71f-f86688d4f31a,Spring,Dataset/Spring/MVI_4571.MOV
+917dee20-19cb-4b06-a672-e57c9fed46eb,Spring,Dataset/Spring/MVI_4572.MOV
+830649e6-7318-423c-88ce-357d10e3af65,Spring,Dataset/Spring/MVI_5428.MOV
+5d45901c-56f1-40b2-94cb-7f6300d3c182,Spring,Dataset/Spring/MVI_4993.MOV
+f2491560-9742-4139-b2db-76e1ac977883,Spring,Dataset/Spring/MVI_4569.MOV
+452a57b5-b80d-48a6-9544-845d39061186,Summer,Dataset/Summer/MVI_4991.MOV
+5c63e9fa-c7d3-4bc1-881a-24bc0772213a,Summer,Dataset/Summer/MVI_4567.MOV
+d5e4bbc4-bb84-4909-bf3d-3046206cfd6d,Summer,Dataset/Summer/MVI_4568.MOV
+93b1de3b-375a-4b7e-b5ee-b4c04ef78862,Summer,Dataset/Summer/MVI_5424.MOV
+8f6aa0c9-eb69-4672-b9bb-963f579c5012,Summer,Dataset/Summer/MVI_4565.MOV
+12acfac0-e1e5-4abd-8e47-6cf75099cf74,Summer,Dataset/Summer/MVI_4566.MOV
+0295a842-d589-496d-9911-597194bd164b,Summer,Dataset/Summer/MVI_4992.MOV
+3c075901-af94-4c48-b7ae-9c6713245d0f,Summer,Dataset/Summer/MVI_5420.MOV
+9bec33ca-1b97-46bb-a82a-f3cd009facae,Summer,Dataset/Summer/MVI_4990.MOV
+26060bf7-03bf-4ddc-b31a-a773bed9135f,Summer,Dataset/Summer/MVI_5422.MOV
+f7220b76-6b82-408a-9636-f73d8b2607c6,Summer,Dataset/Summer/MVI_5421.MOV
+c97d3dee-bf44-42f8-a73f-0b3dd6d21f43,Thank you,Dataset/Thank you/MVI_9950.MOV
+7799682f-fee9-4446-9a1d-61e1dc93d9b7,Thank you,Dataset/Thank you/MVI_0060.MOV
+738d8426-2a06-4b2a-8b6e-ec8e114d355b,Thank you,Dataset/Thank you/MVI_9951.MOV
+3f3ea7bf-bf31-453d-9ce9-ddfcb53e0181,Thank you,Dataset/Thank you/MVI_0060_.MOV
+890b1b34-278f-42d8-b9ad-e9cca120bb6f,Thank you,Dataset/Thank you/MVI_9985.MOV
+c4d8f3bc-5f30-4ffe-96f6-2e34dd8f9449,Thank you,Dataset/Thank you/MVI_0006.MOV
+0deced71-a77f-4397-a5bc-b7509829bc91,Thank you,Dataset/Thank you/MVI_0111.MOV
+719a1ea5-17d2-4793-ab88-216a8b53a678,Thank you,Dataset/Thank you/MVI_0061.MOV
+e4b22b40-837b-4c02-bafa-1bee5ed830af,Thank you,Dataset/Thank you/MVI_9949.MOV
+184be068-ce1b-4e8c-8dff-0e93b0154a7c,Thank you,Dataset/Thank you/MVI_0063.MOV
+db477bec-ecb2-491a-8414-f487c0354378,Thank you,Dataset/Thank you/MVI_0008.MOV
+ac7e33a6-13cb-4758-a8f0-d793f74f14b9,Thank you,Dataset/Thank you/MVI_0059.MOV
+91f91cf9-866a-4466-8c55-242b14c91d2b,Thank you,Dataset/Thank you/MVI_9948.MOV
+09f38fbe-0c2f-430e-96e1-8ffcc24aef89,Thank you,Dataset/Thank you/MVI_0113.MOV
+391878e5-330d-400e-83ec-aaa67da96484,Thank you,Dataset/Thank you/MVI_9986.MOV
+6ab3c57b-c85c-4c71-9b2b-e50415c8d77f,Thank you,Dataset/Thank you/MVI_0062.MOV
+d463d6c5-83cc-4c2f-be6c-21bccabcfa9c,Thank you,Dataset/Thank you/MVI_9984.MOV
+fdd7cf55-71af-44cf-9083-b614a666fd86,Thank you,Dataset/Thank you/MVI_0007.MOV
+d43ff7b1-a954-4da2-8a7c-c699cc6a73c1,Thank you,Dataset/Thank you/MVI_0058.MOV
+78d0ef35-ef2b-44b4-9af0-61866c95b5a4,Thank you,Dataset/Thank you/MVI_0112.MOV
+58a02026-8ca5-48fa-b146-76f4951c57b1,Thank you,Dataset/Thank you/MVI_9987.MOV
+bff423a4-1f2f-455f-a7a4-20ba02cde9d3,Ugly,Dataset/Ugly/MVI_9576.MOV
+840139b8-d4e6-4972-9ec5-60521500bb79,Ugly,Dataset/Ugly/MVI_9578.MOV
+74bef4bc-62ed-4b49-8572-edbfa4fc89a8,Ugly,Dataset/Ugly/MVI_9577.MOV
+d3ed278b-518b-4a42-95ff-ae1f0b6c50e0,Ugly,Dataset/Ugly/MVI_9845.MOV
+10153674-623f-427f-bbba-a6bbe0eb4c90,Ugly,Dataset/Ugly/MVI_9847.MOV
+34c58ef7-be69-4b7f-9bd3-d98de8fbfc8c,Ugly,Dataset/Ugly/MVI_9846.MOV
+4ddb29a6-0861-4a13-b353-3f1c924d970c,Ugly,Dataset/Ugly/MVI_9844.MOV
+45ce9d55-d846-4e64-aaa4-a5de23555f4c,Ugly,Dataset/Ugly/MVI_9579.MOV
+cc77d18c-a77a-4435-ae8c-2851c3566e2c,Winter,Dataset/Winter/MVI_5432.MOV
+521431ce-a89a-444c-87a4-ec5e119849cd,Winter,Dataset/Winter/MVI_4575.MOV
+62fb23f3-e650-4e1e-8dca-457476474b82,Winter,Dataset/Winter/MVI_4996.MOV
+72ad0b57-a2b9-4120-8ca7-d1b65d1b99bc,Winter,Dataset/Winter/MVI_5430.MOV
+015b2978-25b5-4448-8e0c-b8acd61cfe7e,Winter,Dataset/Winter/MVI_4998.MOV
+3d3a72b3-5d18-42bc-9718-8475820aab7f,Winter,Dataset/Winter/MVI_5431.MOV
+449cdd9f-3278-42e5-ab0b-f9b0dfdc6195,Winter,Dataset/Winter/MVI_4573.MOV
+9051765d-c5e6-4b88-92a4-8935d76b8979,Winter,Dataset/Winter/MVI_4574.MOV
+3660205b-4208-457d-80d4-26d412414558,Winter,Dataset/Winter/MVI_5429.MOV
+dbe18897-d17f-42b6-a59b-a1e6d719916a,Winter,Dataset/Winter/MVI_4576.MOV
+0b3b871a-6e0a-45c8-b20e-c0d252275a5f,Winter,Dataset/Winter/MVI_4997.MOV
+f22c356b-b453-4c93-8429-4f40e2616fa5,happy,Dataset/happy/MVI_9540.MOV
+03d1ecdd-6600-4b4a-bdf1-111e843c7c66,happy,Dataset/happy/MVI_9296.MOV
+cde5819c-3c4d-402a-925c-3da26ce0c1d4,happy,Dataset/happy/MVI_5263.MOV
+4cdea603-8ab0-4745-9152-fbf67f078255,happy,Dataset/happy/MVI_5341.MOV
+4543cca6-8563-4d34-bdab-e2ca9f944514,happy,Dataset/happy/MVI_9456.MOV
+a5a87a73-1493-4c7e-a4be-ca9b400dbd29,happy,Dataset/happy/MVI_9375.MOV
+f2ede56c-f2c0-4ecd-92a3-e69aee3eb8b0,happy,Dataset/happy/MVI_9374.MOV
+8fdecd94-7210-420a-bbc2-4a119a001cc2,happy,Dataset/happy/MVI_5184.MOV
+63ef70d6-fae1-4912-80cd-27f94a4e5828,happy,Dataset/happy/MVI_9455.MOV
+6296e338-e989-435d-badd-7416721c6a39,happy,Dataset/happy/MVI_9295.MOV
+50b7276c-8ee4-4d88-aba9-a1a2ad54a3f2,happy,Dataset/happy/MVI_9297.MOV
+c6ab8adc-876a-4f82-b2fd-b9f58a16c114,happy,Dataset/happy/MVI_5265.MOV
+5a90acc6-e00a-4177-ab0e-b2aa8ac0270e,happy,Dataset/happy/MVI_5185.MOV
+e3cb85de-8cb8-4118-bcb7-cab3531c40c3,happy,Dataset/happy/MVI_5264.MOV
+f90f2eb8-a90e-4fd1-ba12-116d03e1bade,happy,Dataset/happy/MVI_5183.MOV
+d361723a-9b75-4c69-abc3-ce3d1a256dd9,happy,Dataset/happy/MVI_9542.MOV
+2ce6329f-1f69-4224-9ffa-498b515a9353,happy,Dataset/happy/MVI_9454.MOV
+99d23473-2428-400c-956c-1b340a5ded7a,happy,Dataset/happy/MVI_5342.MOV
+c1ec7156-49ca-4a4c-9e24-75b3cffaa70b,happy,Dataset/happy/MVI_5343.MOV
+10951856-0e80-41bd-ad39-9e58dd9bbdf7,happy,Dataset/happy/MVI_9376.MOV
+611bccc6-d446-4576-a394-97f225fee8f7,happy,Dataset/happy/MVI_9541.MOV
+c9c813ec-8f44-411e-837d-9a17404ea545,loud,Dataset/loud/MVI_9450.MOV
+4b679790-7fc6-40fb-bada-f2ce3f336ab7,loud,Dataset/loud/MVI_9449.MOV
+3ac19d97-a284-4c03-b7b8-59e63d44b948,loud,Dataset/loud/MVI_5178.MOV
+ec36cc61-7e30-4cc5-a5db-0917b28e6131,loud,Dataset/loud/MVI_5337.MOV
+fbdfc611-b86d-43bf-8858-0e8c44efd59a,loud,Dataset/loud/MVI_9534.MOV
+ee89947b-db56-47ef-90fd-051cdad95ee7,loud,Dataset/loud/MVI_9291.MOV
+45e73d9e-a393-43ff-8f35-35834af6785a,loud,Dataset/loud/MVI_9370.MOV
+7a513d54-339d-49e9-b3e7-3c810bfaded1,loud,Dataset/loud/MVI_5179.MOV
+c9660aba-2837-432a-84c1-c12b18c2666b,loud,Dataset/loud/MVI_9290.MOV
+afb583a1-77c8-485c-a00a-3e63894b07c8,loud,Dataset/loud/MVI_5335.MOV
+70c682da-767e-4d7f-aae5-4a5d26f6b4d6,loud,Dataset/loud/MVI_9536.MOV
+d3142536-0686-4804-a72a-a5aadbf23f6f,loud,Dataset/loud/MVI_9448.MOV
+d3a9325f-8ef1-4271-a9fc-3d469b0f2254,loud,Dataset/loud/MVI_9369.MOV
+3c0a6875-b74c-43f4-8ae4-dfab58721201,loud,Dataset/loud/MVI_9535.MOV
+850d31ab-9717-46e8-8a7a-5d5efa816e67,loud,Dataset/loud/MVI_5177.MOV
+4b17a646-25e7-47dd-b40b-980d702df165,loud,Dataset/loud/MVI_5259.MOV
+a41faaaa-33fd-491f-85cf-be9389ecd5b0,loud,Dataset/loud/MVI_5336.MOV
+23141e57-d078-4bc7-ad5c-fb7878a6af97,loud,Dataset/loud/MVI_5257.MOV
+2438f455-c15c-4184-80b0-dbc1a141ca85,loud,Dataset/loud/MVI_9368.MOV
+2b712bc4-f5d4-4f7a-9bcf-4afdd61c7674,loud,Dataset/loud/MVI_5258.MOV
+44b9b356-58a7-40a6-8a7f-e2c5987fe982,loud,Dataset/loud/MVI_9289.MOV
+2efa72ea-ea3b-4791-a13e-8fcb303b1cb8,quiet,Dataset/quiet/MVI_9539.MOV
+3011b59f-ae0e-4066-92bb-79ec2a086b64,quiet,Dataset/quiet/MVI_9372.MOV
+b7dd1c7d-8f12-41ea-b822-dc2fc0db44c5,quiet,Dataset/quiet/MVI_9292.MOV
+9871665a-fb24-4606-a9ea-c9586465e501,quiet,Dataset/quiet/MVI_5180.MOV
+8532db21-c407-485a-8862-26523363e537,quiet,Dataset/quiet/MVI_5339.MOV
+db1e35be-2164-4110-9964-5cfb496d290f,quiet,Dataset/quiet/MVI_9371.MOV
+ef61bb36-cf62-4f76-bb07-756b69e58ad0,quiet,Dataset/quiet/MVI_5340.MOV
+4f7601cc-d08d-43ab-9acd-33d06b3ccc43,quiet,Dataset/quiet/MVI_9294.MOV
+86e92725-be33-46a5-b356-a413bfb20246,quiet,Dataset/quiet/MVI_5181.MOV
+bacf35f7-2cc3-4683-ba46-71fe4e3028b9,quiet,Dataset/quiet/MVI_9293.MOV
+c0f5e831-63a1-4ccf-9030-bffd0533a3e7,quiet,Dataset/quiet/MVI_5338.MOV
+e6ca4a0d-323c-4ee7-adbc-ff34a3c7c05e,quiet,Dataset/quiet/MVI_9452.MOV
+b7e89ec8-f655-4d81-a00c-373f4062a034,quiet,Dataset/quiet/MVI_5262.MOV
+62c0c8ee-5fca-4b37-9071-912ac53113b7,quiet,Dataset/quiet/MVI_9537.MOV
+6f1b1467-75e7-4aa5-abd0-f7439b7003d2,quiet,Dataset/quiet/MVI_9453.MOV
+53c4b5d0-8e92-46d1-810d-959609e299b9,quiet,Dataset/quiet/MVI_9373.MOV
+4df6e668-1a2d-4ce9-936a-875cf3dc5342,quiet,Dataset/quiet/MVI_5182.MOV
+38511403-519e-407e-8ffc-84af386cc30f,quiet,Dataset/quiet/MVI_9538.MOV
+1b64222d-ccc7-4e68-94e1-c286e96e5851,quiet,Dataset/quiet/MVI_5261.MOV
+ad9f2ea8-2449-41de-8efa-1d3dd35b5e7e,quiet,Dataset/quiet/MVI_5260.MOV
+6932a906-9129-4e09-837f-cdd220f38080,quiet,Dataset/quiet/MVI_9451.MOV
+b2a2fb81-2158-46b4-ab7d-9b5c68d12a8f,sad,Dataset/sad/MVI_9568.MOV
+cf7ef61e-897e-4bdb-bdda-2087c0c8fc26,sad,Dataset/sad/MVI_9722.MOV
+6b242936-63f6-4e81-b2b6-5a481723533e,sad,Dataset/sad/MVI_9565.MOV
+08263fcf-3529-4ea0-bc90-d2c977c06e98,sad,Dataset/sad/MVI_9566.MOV
+99b6b26f-881c-4f44-9c8c-b10258a469aa,sad,Dataset/sad/MVI_9721.MOV
+d5dbcf93-a028-4a3c-a3fc-3807a8dede8e,sad,Dataset/sad/MVI_9720.MOV
+37d144a0-5b12-4cb1-ba21-8ba23225b35e,sad,Dataset/sad/MVI_9719.MOV
+131ac4e5-8e44-4e7d-920b-13ef0df7c954,sad,Dataset/sad/MVI_9567.MOV
